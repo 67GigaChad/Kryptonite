@@ -1,4 +1,0 @@
-# Kryptonite
-# Kryptonite
-# Kryptonite
-# Kryptonite
